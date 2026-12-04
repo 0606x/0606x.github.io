@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" role="img" aria-labelledby="title desc">
+<title id="title">辐条的局部截面示意</title><desc id="desc">左边为散放的高斯；右边为沿圆形截面排布并以箭头指向外侧的高斯。概念示意图。</desc>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 8 4 0 8z" fill="#286b65"/></marker></defs>
+<rect width="920" height="420" rx="20" fill="#f6f2e9"/>
+<g fill="#263433" font-family="system-ui, sans-serif"><text x="43" y="57" font-size="29" font-weight="650">一根辐条的局部截面</text><text x="43" y="88" font-size="16" fill="#4b5754">两种高斯分布的概念示意</text></g>
+<g fill="#fffdf7" stroke="#d6d0c2"><rect x="43" y="111" width="403" height="265" rx="11"/><rect x="474" y="111" width="403" height="265" rx="11"/></g>
+<g font-family="system-ui, sans-serif" font-size="21" font-weight="600" fill="#263433"><text x="67" y="150">没有表面朝向</text><text x="498" y="150">有向高斯沿截面排列</text></g>
+<g fill="none" stroke="#afa38c" stroke-width="2" stroke-dasharray="5 5"><circle cx="244" cy="255" r="65"/><circle cx="676" cy="255" r="65"/></g>
+<g fill="#b67d63" fill-opacity=".34" stroke="#95634d" stroke-opacity=".59" stroke-width="1.5">
+<ellipse cx="215" cy="217" rx="34" ry="15" transform="rotate(-29 215 217)"/><ellipse cx="256" cy="203" rx="33" ry="14" transform="rotate(19 256 203)"/><ellipse cx="290" cy="232" rx="30" ry="16" transform="rotate(72 290 232)"/><ellipse cx="273" cy="276" rx="38" ry="14" transform="rotate(54 273 276)"/><ellipse cx="233" cy="295" rx="30" ry="17" transform="rotate(-9 233 295)"/><ellipse cx="202" cy="257" rx="36" ry="18" transform="rotate(76 202 257)"/>
+</g>
+<g transform="translate(676 255)" fill="#79b3a6" fill-opacity=".49" stroke="#4f9588">
+<ellipse cx="0" cy="-65" rx="25" ry="9"/><ellipse cx="0" cy="-65" rx="25" ry="9" transform="rotate(45)"/><ellipse cx="0" cy="-65" rx="25" ry="9" transform="rotate(90)"/><ellipse cx="0" cy="-65" rx="25" ry="9" transform="rotate(135)"/><ellipse cx="0" cy="-65" rx="25" ry="9" transform="rotate(180)"/><ellipse cx="0" cy="-65" rx="25" ry="9" transform="rotate(225)"/><ellipse cx="0" cy="-65" rx="25" ry="9" transform="rotate(270)"/><ellipse cx="0" cy="-65" rx="25" ry="9" transform="rotate(315)"/>
+</g>
+<g transform="translate(676 255)" stroke="#286b65" stroke-width="1.7" marker-end="url(#a)"><path d="M0 -66V-90"/><path d="M0 -66V-90" transform="rotate(45)"/><path d="M0 -66V-90" transform="rotate(90)"/><path d="M0 -66V-90" transform="rotate(135)"/><path d="M0 -66V-90" transform="rotate(180)"/><path d="M0 -66V-90" transform="rotate(225)"/><path d="M0 -66V-90" transform="rotate(270)"/><path d="M0 -66V-90" transform="rotate(315)"/></g>
+<g fill="#4b5754" font-family="system-ui, sans-serif" font-size="15"><text x="67" y="355">虚线：想恢复的截面</text><text x="498" y="355">箭头：局部朝外的法线</text></g></svg>

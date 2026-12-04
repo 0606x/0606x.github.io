@@ -10,11 +10,32 @@
         </author>
         <description>BNU CS Student</description>
         <language>zh-CN</language>
-        <pubDate>Tue, 21 Jul 2026 18:22:54 +0800</pubDate>
-        <lastBuildDate>Tue, 21 Jul 2026 18:22:54 +0800</lastBuildDate>
+        <pubDate>Fri, 04 Dec 2026 16:15:00 +0800</pubDate>
+        <lastBuildDate>Fri, 04 Dec 2026 16:15:00 +0800</lastBuildDate>
         <category term="计算机" />
         <category term=" 学生" />
         <category term=" 个人博客" />
+        <item>
+            <guid isPermalink="true">https://0606x.github.io/2026/12/04/gaussian-wrapping-from-blobs-to-spokes/</guid>
+            <title>读 Gaussian Wrapping：把辐条留在网格里</title>
+            <link>https://0606x.github.io/2026/12/04/gaussian-wrapping-from-blobs-to-spokes/</link>
+            <category term="科研随笔" scheme="https://0606x.github.io/categories/%E7%A7%91%E7%A0%94%E9%9A%8F%E7%AC%94/" />
+            <category term="3DGS" scheme="https://0606x.github.io/tags/3DGS/" />
+            <category term="三维重建" scheme="https://0606x.github.io/tags/%E4%B8%89%E7%BB%B4%E9%87%8D%E5%BB%BA/" />
+            <category term="Gaussian Wrapping" scheme="https://0606x.github.io/tags/Gaussian-Wrapping/" />
+            <pubDate>Fri, 04 Dec 2026 16:15:00 +0800</pubDate>
+            <description><![CDATA[ &lt;p&gt;最近在做视频里的物体重建，碰到一个和铁丝有关的问题。原图上铁丝和背景分得开，重建以后，铁丝边上却会带上一些背景的颜色。笔者起初在查深度估计，后来读到 Gaussian Wrapping。论文用自行车辐条展示了另一类问题：细杆在渲染里看得清，提取成网格后却可能断掉。&lt;/p&gt;
+&lt;p&gt;&lt;span id=&#34;more&#34;&gt;&lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;之前看高斯重建的结果，笔者习惯先看渲染图。辐条在图上清楚，很容易忽略它在三维里的形状。可是一根辐条在画面里可能只有几像素宽。几个有点错开的高斯，只要从这个方向投影还叠在一起，画出来照样像一条线。把结果变成网格再转一下，原来藏在投影里的断口和厚度才会露出来。&lt;/p&gt;
+&lt;p&gt;&lt;img loading=&#34;lazy&#34; src=&#34;/assets/posts/gaussian-wrapping/spokes-schematic.svg&#34; alt=&#34;辐条附近的局部截面：散开的高斯与沿表面定向的高斯&#34; /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;图：辐条截面与有向高斯。笔者绘制。实际重建网格见&lt;a href=&#34;https://diego1401.github.io/BlobsToSpokesWebsite/&#34;&gt;论文项目页&lt;/a&gt;。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;Gaussian Wrapping 给每个高斯加了一条有朝向的法线。原来一个椭球在空间里可以有自己的长短轴，但长短轴本身不会告诉你哪一侧是物体外面。这里的法线有正反，训练会让表面附近的高斯尽量朝外。再配合增密，就有机会让它们沿着辐条围出一圈连续的表面。最后提网格的时候，两根辐条之间该空着的地方还是空着。这里说的「封闭表面」指单根辐条自己的表面。辐条之间的空隙仍然保留。&lt;/p&gt;
+&lt;p&gt;论文还做了两组消融。同一个 Wrapping 模块加到 RaDe-GS 上，Tanks &amp;amp; Temples 六个场景的 Virtual Scan F1 从 0.39 到 0.48；但在作者自己的管线里，加入法线对齐和增密后，这项 F1 仍是 0.53，主要变化体现在用网格重新渲染出来的图像。作者把差异归因于基线使用的光栅化器：在他们的管线里，高斯的位置原本就比较贴近表面。&lt;a href=&#34;https://www.lix.polytechnique.fr/Labo/Ovsjanikov.Maks/papers/GaussianWrapping_ECCV2026.pdf#page=14&#34;&gt;数字见论文表 3&lt;/a&gt;。&lt;/p&gt;
+&lt;p&gt;回到最初看的铁丝，笔者更想先把初始化点、渲染和网格摆在一起看。如果点云一开始就把网孔后面的背景带到了前面，得回去查深度和掩码；如果点的位置还行，渲染也清楚，只有网格把细杆吃掉了，这时就适合拿 Wrapping 做对照。单看一张截图，两种问题有时很像。分别检查可以少跑一轮与问题无关的实验。&lt;/p&gt;
+&lt;p&gt;以后评估这类资产，笔者会留一张斜后方的近景，用来检查细杆是否连贯、空隙是否保留。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://arxiv.org/abs/2604.07337&#34;&gt;论文&lt;/a&gt; · &lt;a href=&#34;https://diego1401.github.io/BlobsToSpokesWebsite/&#34;&gt;项目页&lt;/a&gt; · &lt;a href=&#34;https://github.com/diego1401/GaussianWrapping&#34;&gt;代码&lt;/a&gt;&lt;/p&gt;
+ ]]></description>
+        </item>
         <item>
             <guid isPermalink="true">https://0606x.github.io/2026/07/21/hello-world/</guid>
             <title>Hello World</title>

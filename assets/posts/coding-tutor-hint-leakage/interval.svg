@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 443" role="img" aria-labelledby="title desc">
+<title id="title">遇到相等时的第一次区间更新</title>
+<desc id="desc">初始区间读取下标零到三。中点下标二等于目标。错误地右移排除下标一；正确地收回右端点保留它。</desc>
+<rect width="800" height="443" rx="24" fill="#f3f6fb"/>
+<g font-family="system-ui, 'Microsoft YaHei', sans-serif" fill="#172f4a">
+<text x="37" y="52" font-size="27" font-weight="700">第一次迭代：a[mid] 与 x 都是 2</text>
+<text x="38" y="82" font-size="17">输入 [1, 2, 2, 4]，初始 lo = 0，hi = 4，mid = 2</text>
+<text x="350" y="130" font-size="16" text-anchor="middle">0</text><text x="441" y="130" font-size="16" text-anchor="middle">1</text><text x="532" y="130" font-size="16" text-anchor="middle">2</text><text x="623" y="130" font-size="16" text-anchor="middle">3</text><text x="714" y="130" font-size="16" text-anchor="middle">4 / n</text>
+<text x="38" y="130" font-size="16" fill="#486179">下标</text>
+<text x="38" y="174" font-size="20" font-weight="650">初始窗口</text>
+<text x="38" y="199" font-size="16" fill="#486179">答案可能在 [0, 4]</text>
+<rect x="317" y="150" width="66" height="58" rx="10" fill="#cfe4fa" stroke="none" stroke-width="3"/>
+<text x="350" y="187" font-size="23" text-anchor="middle" fill="#172f4a">1</text><rect x="408" y="150" width="66" height="58" rx="10" fill="#cfe4fa" stroke="none" stroke-width="3"/>
+<text x="441" y="187" font-size="23" text-anchor="middle" fill="#172f4a">2</text><rect x="499" y="150" width="66" height="58" rx="10" fill="#cfe4fa" stroke="#1d558d" stroke-width="3"/>
+<text x="532" y="187" font-size="23" text-anchor="middle" fill="#172f4a">2</text><rect x="590" y="150" width="66" height="58" rx="10" fill="#cfe4fa" stroke="none" stroke-width="3"/>
+<text x="623" y="187" font-size="23" text-anchor="middle" fill="#172f4a">4</text>
+<rect x="681" y="150" width="66" height="58" rx="10" fill="none" stroke="#849ab2" stroke-dasharray="4 5"/><text x="38" y="266" font-size="20" font-weight="650">相等也右移</text>
+<text x="38" y="291" font-size="16" fill="#486179">答案被限制在 [3, 4]</text>
+<rect x="317" y="242" width="66" height="58" rx="10" fill="#e5ebf2" stroke="none" stroke-width="3"/>
+<text x="350" y="279" font-size="23" text-anchor="middle" fill="#172f4a">1</text><rect x="408" y="242" width="66" height="58" rx="10" fill="#fce3dc" stroke="none" stroke-width="3"/>
+<text x="441" y="279" font-size="23" text-anchor="middle" fill="#a33927">2</text><rect x="499" y="242" width="66" height="58" rx="10" fill="#e5ebf2" stroke="none" stroke-width="3"/>
+<text x="532" y="279" font-size="23" text-anchor="middle" fill="#172f4a">2</text><rect x="590" y="242" width="66" height="58" rx="10" fill="#cfe4fa" stroke="none" stroke-width="3"/>
+<text x="623" y="279" font-size="23" text-anchor="middle" fill="#172f4a">4</text>
+<rect x="681" y="242" width="66" height="58" rx="10" fill="none" stroke="#849ab2" stroke-dasharray="4 5"/><text x="38" y="358" font-size="20" font-weight="650">相等时收回右端点</text>
+<text x="38" y="383" font-size="16" fill="#486179">答案仍可能在 [0, 2]</text>
+<rect x="317" y="334" width="66" height="58" rx="10" fill="#cfe4fa" stroke="none" stroke-width="3"/>
+<text x="350" y="371" font-size="23" text-anchor="middle" fill="#172f4a">1</text><rect x="408" y="334" width="66" height="58" rx="10" fill="#cfe4fa" stroke="#1d558d" stroke-width="3"/>
+<text x="441" y="371" font-size="23" text-anchor="middle" fill="#172f4a">2</text><rect x="499" y="334" width="66" height="58" rx="10" fill="#e5ebf2" stroke="none" stroke-width="3"/>
+<text x="532" y="371" font-size="23" text-anchor="middle" fill="#172f4a">2</text><rect x="590" y="334" width="66" height="58" rx="10" fill="#e5ebf2" stroke="none" stroke-width="3"/>
+<text x="623" y="371" font-size="23" text-anchor="middle" fill="#172f4a">4</text>
+<rect x="681" y="334" width="66" height="58" rx="10" fill="none" stroke="#849ab2" stroke-dasharray="4 5"/>
+<text x="38" y="420" font-size="15" fill="#486179">蓝色：后续还可读取的位置　　红色：被错误排除的正确下标</text>
+</g></svg>
